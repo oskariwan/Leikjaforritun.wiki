@@ -15,15 +15,17 @@ game object eru allar hlutirnar í heiminum okkar t.d. player, gatan sem playeri
 game object er bara hlutur sem er í hverfinu. prefab er hlutur sem er vistað í asset folderinn sem þú getur hent í heiminum hvenær sem er og kosturinn við prefab er t.d. að þú hefur 100 obstacle prefabs og þú vilt breyta þyngd(mass) þá geturu breytt obstacle prefab þyngdin í staðin fyrir að ýta á hvert einasta obstacle.
 
 6.	Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:
-i.	Scene view
+a.	Scene view
 lætur þig sjá og breyta allt scenið í leiknum.
 
-ii.	Game view
-þú sérð hvað þú myndir sjá ef leikurinn var í gangi og þú sérð í sjónarhorn frá myndavélina
-iii.	Project
+b.	Game view
+þú sérð hvað þú myndir sjá ef leikurinn var í gangi og þú sérð í sjónarhorn frá myndavélina.
+
+c.	Project
 project er hvar þú finnur asset folderið þitt og fleyra
 
-iv.	Hierarchy
+d.	Hierarchy
 hér sérðu öll objectin í sceninu
-v.	Inspector
+
+e.	Inspector
 þú getur séð og breytt componentin í objectið sem þú valdir
